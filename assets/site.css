@@ -1,0 +1,71 @@
+@font-face { font-family: "Montserrat"; src: url("../fonts/Montserrat-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("../fonts/Montserrat-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+
+:root {
+  --navy: #0F1B2D;
+  --slate: #2A3B55;
+  --teal: #21C7B5;
+  --amber: #FFB020;
+  --offwhite: #F4F1EA;
+  --muted: #A9B4C7;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--navy);
+  color: var(--offwhite);
+  line-height: 1.65;
+  font-size: 16px;
+}
+a { color: var(--teal); text-decoration: none; }
+a:hover, a:focus { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 22px; }
+
+header.site {
+  border-bottom: 1px solid var(--slate);
+  padding: 18px 0;
+}
+.brand { font-weight: 800; font-size: 1.25rem; letter-spacing: .4px; color: var(--offwhite); }
+.brand span { color: var(--teal); }
+nav.site { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .92rem; }
+nav.site a { color: var(--muted); }
+nav.site a[aria-current="page"] { color: var(--teal); }
+
+main.wrap { padding-top: 36px; padding-bottom: 60px; }
+h1 { font-size: clamp(1.8rem, 4.5vw, 2.6rem); line-height: 1.2; margin: 0 0 12px; font-weight: 800; }
+h2 { font-size: 1.2rem; margin: 34px 0 10px; color: var(--teal); font-weight: 700; }
+p, li { color: var(--offwhite); }
+.lead { font-size: 1.08rem; color: var(--offwhite); max-width: 60ch; }
+.note { color: var(--muted); font-size: .9rem; }
+
+.card {
+  background: var(--slate);
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin: 14px 0;
+}
+.pill {
+  display: inline-block;
+  background: rgba(33, 199, 181, .15);
+  color: var(--teal);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .3px;
+}
+.placeholder { color: var(--amber); }
+.grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .grid { grid-template-columns: 1fr 1fr; } }
+
+footer.site {
+  border-top: 1px solid var(--slate);
+  padding: 22px 0 40px;
+  color: var(--muted);
+  font-size: .88rem;
+}
